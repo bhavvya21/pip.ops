@@ -1,0 +1,13 @@
+period,reason,count
+previous,Delivery delays,18
+current,Delivery delays,42
+previous,Product quality,12
+current,Product quality,17
+previous,Wrong item,8
+current,Wrong item,9
+previous,Changed mind,7
+current,Changed mind,8
+previous,Billing issues,5
+current,Billing issues,6
+previous,Other,4
+current,Other,6
