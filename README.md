@@ -6,6 +6,34 @@
 
 A hosted operations workspace with document retrieval, CSV analysis, resumable specialist workflows, human approvals, internal tasks, and audit history. React frontend and JavaScript API run together on Cloudflare Workers, with Cloudflare D1 persistence and Sites-managed ChatGPT sign-in. No localhost is required to use the app. The current Site is owner-private.
 
+## Website screenshots
+
+### Dashboard
+
+![pip.ops cloud dashboard](docs/cloud-screenshots/cloud-dashboard.png)
+
+### Analysis report
+
+Server-calculated results and evidence from an uploaded sample CSV.
+
+![Saved analysis report](docs/cloud-screenshots/saved-report.png)
+
+### Approved tasks
+
+An approved follow-up, marked complete and retained after refreshing the page.
+
+![Persisted approved task](docs/cloud-screenshots/tasks-persisted.png)
+
+### Audit history
+
+![Workflow and approval audit events](docs/cloud-screenshots/audit-events.png)
+
+### Backend settings
+
+The cloud backend is connected. AI credentials are not configured yet; data analysis is available.
+
+![Cloud backend and AI configuration status](docs/cloud-screenshots/backend-settings.png)
+
 ## What's functional
 
 - **Cloud knowledge library:** upload, preview, select, and remove CSV/TXT/Markdown documents.
