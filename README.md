@@ -10,29 +10,31 @@ A hosted operations workspace with document retrieval, CSV analysis, resumable s
 
 ### Dashboard
 
-![pip.ops cloud dashboard](docs/cloud-screenshots/cloud-dashboard.png)
+![Dashboard](docs/cloud-screenshots/cloud-dashboard.png)
 
-### Analysis report
+### Workspace metrics and specialist team
 
-Server-calculated results and evidence from an uploaded sample CSV.
+![Workspace metrics and specialist team](docs/cloud-screenshots/agent-team.png)
 
-![Saved analysis report](docs/cloud-screenshots/saved-report.png)
+### Analysis report and workflow trace
 
-### Approved tasks
+![Analysis report and workflow trace](docs/cloud-screenshots/saved-report.png)
 
-An approved follow-up, marked complete and retained after refreshing the page.
+### Refund comparison chart
 
-![Persisted approved task](docs/cloud-screenshots/tasks-persisted.png)
+![Refund comparison chart](docs/cloud-screenshots/refund-chart.png)
 
-### Audit history
+### Source evidence and approved follow-up
 
-![Workflow and approval audit events](docs/cloud-screenshots/audit-events.png)
+![Source evidence and approved follow-up](docs/cloud-screenshots/source-evidence.png)
 
-### Backend settings
+### Knowledge library
 
-The cloud backend is connected. AI credentials are not configured yet; data analysis is available.
+![Knowledge library](docs/cloud-screenshots/knowledge-library.png)
 
-![Cloud backend and AI configuration status](docs/cloud-screenshots/backend-settings.png)
+### Approvals and decision history
+
+![Approvals and decision history](docs/cloud-screenshots/approval-history.png)
 
 ## What's functional
 

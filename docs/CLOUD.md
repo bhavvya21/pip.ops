@@ -1,31 +1,31 @@
-# pip.ops — hosted backend
+# pip.ops — hosted workspace screenshots
 
-The current app runs at [the online pip.ops URL](https://pip-operations-team.me-ed0430495.chatgpt.site). The frontend and API share this origin, with signed-in identity and Cloudflare D1 storage.
+Screenshots of the online workspace. The report uses an uploaded sample CSV and computed results; live AI credentials are not configured yet.
 
-## Connected workspace
+## Dashboard
 
-![Cloud dashboard](cloud-screenshots/cloud-dashboard.png)
+![Dashboard](cloud-screenshots/cloud-dashboard.png)
 
-## Saved calculation and evidence
+## Workspace metrics and specialist team
 
-This verification run analyzes an explicitly uploaded sample CSV. The workflow outputs are calculated on the server, not replayed from the old demo.
+![Workspace metrics and specialist team](cloud-screenshots/agent-team.png)
 
-![Saved report](cloud-screenshots/saved-report.png)
+## Analysis report and workflow trace
 
-## Approval creates a task
+![Analysis report and workflow trace](cloud-screenshots/saved-report.png)
 
-The task was approved, marked done, and then observed again after a full page refresh.
+## Refund comparison chart
 
-![Persisted task](cloud-screenshots/tasks-persisted.png)
+![Refund comparison chart](cloud-screenshots/refund-chart.png)
 
-## Persisted audit history
+## Source evidence and approved follow-up
 
-Upload, workflow steps, approval, and task updates are recorded in the online database. Very short synchronous steps can display zero milliseconds at the hosted clock's resolution; demo latency constants are not used.
+![Source evidence and approved follow-up](cloud-screenshots/source-evidence.png)
 
-![Audit events](cloud-screenshots/audit-events.png)
+## Knowledge library
 
-## Backend and AI status
+![Knowledge library](cloud-screenshots/knowledge-library.png)
 
-The backend is connected. AI is intentionally not configured yet, per the user's instruction. Data analysis is available immediately; AI investigation becomes available after a hosted model secret is configured and deployed.
+## Approvals and decision history
 
-![Backend settings](cloud-screenshots/backend-settings.png)
+![Approvals and decision history](cloud-screenshots/approval-history.png)
